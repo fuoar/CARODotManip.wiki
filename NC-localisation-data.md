@@ -1,4 +1,4 @@
-We can rely on substrates with grids of metallic markers to localise emitters in a reproducible manner.
+We rely on substrates with grids of metallic markers together with a steering mirror to localise emitters in a reproducible manner. Three types of spatial information can be saved with each dataset:
 
 ## Marker position
 Before starting an XYMap, the user can set the nearest marker position
