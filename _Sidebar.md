@@ -10,5 +10,4 @@
 ## **Upgrade CARODotManip**
 
 * [Add a device to control](https://github.com/fuoar/CARODotManip/wiki/Experiments)
-
 * [Add an experiment to perform](https://github.com/fuoar/CARODotManip/wiki/Experiments)
