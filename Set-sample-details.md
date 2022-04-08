@@ -1,6 +1,6 @@
 When placing a new sample in the cryostat, make sure to add the sample details before performing experiments.
 
-**The [[synthesis|Set sample details#new synthesis]] and [[sample|Set sample details#new sample]] details must be added before starting the program**.
+**The [[synthesis|Set sample details#new synthesis]] and [[sample|Set sample details#new sample]] details must be added before starting the program**. If program is already running, details can be modified but do not take effect until `Change Sample` is pressed.
 
 ## New synthesis
 For a new synthesis, first make sure that the program is **not** running. Go to the Settings pane and right-click on the current synthesis indicator (highlighted in the image):
