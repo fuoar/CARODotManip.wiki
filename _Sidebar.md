@@ -1,13 +1,10 @@
 ## **Understand CARODotManip**
-
 * Platform
 * **[Experiments](https://github.com/fuoar/CARODotManip/wiki/Experiments)**
 
 ## **Use CARODotManip**
-
 * [Add sample details](https://github.com/fuoar/CARODotManip/wiki/Experiments)
 
 ## **Upgrade CARODotManip**
-
 * [Add a device to control](https://github.com/fuoar/CARODotManip/wiki/Experiments)
 * [Add an experiment to perform](https://github.com/fuoar/CARODotManip/wiki/Experiments)
