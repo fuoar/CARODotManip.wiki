@@ -1,6 +1,6 @@
 ## How experiments are saved
 
-![image](https://user-images.githubusercontent.com/19963573/162545591-4ea65976-6337-42e9-af2a-a10f1d5efb8e.png)
+[[images/save_flowchart.png]]
 
 where `autosave` is the boxed disk on the top right next to the `QUIT` button.
 
