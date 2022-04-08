@@ -11,4 +11,8 @@ Note that continuous acquisitions cannot be saved.
 
 ## What is actually saved
 
+A typical sample is shown here:
+
 ![image](https://user-images.githubusercontent.com/19963573/162545429-0eef0bfb-922e-41b2-b05d-4d9f0a836a71.png)
+
+A more detailed description can be found ?
