@@ -7,6 +7,7 @@
 ## **Use CARODotManip**
 * [[Startup|Startup]]
 * [[NC localisation data]]
+* [[Save data]]
 
 ## **Upgrade CARODotManip**
 * [Add a device to control](https://github.com/fuoar/CARODotManip/wiki/Add-a-device-to-control)
