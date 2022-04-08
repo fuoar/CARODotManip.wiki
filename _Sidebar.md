@@ -6,5 +6,5 @@
 * [Add sample details](https://github.com/fuoar/CARODotManip/wiki/Experiments)
 
 ### **Upgrade CARODotManip**
-* [Add a device to control](https://github.com/fuoar/CARODotManip/wiki/Experiments)
+* [Add a device to control](https://github.com/fuoar/CARODotManip/wiki/Add-a-device-to-control)
 * [Add an experiment to perform](https://github.com/fuoar/CARODotManip/wiki/Experiments)
