@@ -3,6 +3,12 @@
 
 # Excitation
 
+Excitation can be provided by three different laser sources:
+
+* pulsed Ti:Sa laser
+* continuous laser diode
+* supercontinuum light source that can be filtered down to < 2 nm width with a LLTF
+
 # 4f and sample
 
 # Detection
