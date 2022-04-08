@@ -1,6 +1,6 @@
 ## How experiments are saved
 
-![image](https://user-images.githubusercontent.com/19963573/162544921-780ff757-d767-402e-8fed-be37c5c1c8de.png)
+![image](https://user-images.githubusercontent.com/19963573/162545591-4ea65976-6337-42e9-af2a-a10f1d5efb8e.png)
 
 where `autosave` is the boxed disk on the top right next to the `QUIT` button.
 
