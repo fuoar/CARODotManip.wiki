@@ -2,7 +2,7 @@
 ### **Understand CARODotManip**
 * **[Platform](https://github.com/fuoar/CARODotManip/wiki/Platform)**
 * **[Experiments](https://github.com/fuoar/CARODotManip/wiki/Experiments)**
-
+* **[Code principles](https://github.com/fuoar/CARODotManip/wiki/Code-principles)**
 ### **Use CARODotManip**
 * [Set sample details](https://github.com/fuoar/CARODotManip/wiki/Set-sample-details)
 
