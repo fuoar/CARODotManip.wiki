@@ -3,7 +3,7 @@
 * **[Experiments](https://github.com/fuoar/CARODotManip/wiki/Experiments)**
 
 ### **Use CARODotManip**
-* [Add sample details](https://github.com/fuoar/CARODotManip/wiki/Experiments)
+* [Add sample details](https://github.com/fuoar/CARODotManip/wiki/Add-sample-details)
 
 ### **Upgrade CARODotManip**
 * [Add a device to control](https://github.com/fuoar/CARODotManip/wiki/Add-a-device-to-control)
