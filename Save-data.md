@@ -8,3 +8,7 @@ Tha `autosave` button can be set to on or off ![image](https://user-images.githu
 
 Note that continuous acquisitions cannot be saved. 
 
+
+## What is actually saved
+
+![image](https://user-images.githubusercontent.com/19963573/162545429-0eef0bfb-922e-41b2-b05d-4d9f0a836a71.png)
