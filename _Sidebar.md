@@ -1,4 +1,5 @@
 ## [Home](https://github.com/fuoar/CARODotManip/wiki/Home)
+## [Getting started](https://github.com/fuoar/CARODotManip/wiki/Getting-started)
 ## **Understand CARODotManip**
 * **[Platform](https://github.com/fuoar/CARODotManip/wiki/Platform)**
 * **[Experiments](https://github.com/fuoar/CARODotManip/wiki/Experiments)**
