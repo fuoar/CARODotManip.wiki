@@ -1,0 +1,6 @@
+- Start LabVIEW
+- Open project `ControleManip.lvproj`
+- Open main VI `Controle_Manip_Main_GUI.vi`
+- [[Set sample details]]
+- Select all devices to connect
+- Run the VI (white arrow in the top left toolbar or Ctrl+R)
