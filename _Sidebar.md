@@ -1,6 +1,6 @@
-[Home](https://github.com/fuoar/CARODotManip/wiki/Home)
+[**Home**](https://github.com/fuoar/CARODotManip/wiki/Home)
 
-[Getting started](https://github.com/fuoar/CARODotManip/wiki/Getting-started)
+[**Getting started**](https://github.com/fuoar/CARODotManip/wiki/Getting-started)
 
 **Understand CARODotManip**
 * [Platform](https://github.com/fuoar/CARODotManip/wiki/Platform)
@@ -17,4 +17,4 @@
 * [Add a device to control](https://github.com/fuoar/CARODotManip/wiki/Add-a-device-to-control)
 * [Add an experiment](https://github.com/fuoar/CARODotManip/wiki/Add-an-experiment)
 
-## [[Meta]]
+**[[Meta]]**
