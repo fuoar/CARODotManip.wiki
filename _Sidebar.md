@@ -7,6 +7,7 @@
 ## **Use CARODotManip**
 * [[Startup|Startup]]
 * [[NC localisation data]]
+* [[Measure]]
 * [[Save data]]
 
 ## **Upgrade CARODotManip**
