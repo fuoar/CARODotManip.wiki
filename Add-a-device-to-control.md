@@ -1,10 +1,15 @@
-1. Initialise device connection
+To add a device, changes must be implemented in three main areas of the block diagram:
+
+1. initialise device connection
+2. device functionalities
+3. close device connection
+
+
+## Initialise device connection
    * Add a frame in the structure shown in 
    <img src="https://raw.githubusercontent.com/wiki/fuoar/CARODotManip/images/lv_code_insides_1.jpg" data-canonical-src="https://raw.githubusercontent.com/wiki/fuoar/CARODotManip/images/lv_code_insides_1.jpg" width="50%"/> 
-2. Device functionalities
-3. Close device connection
+## Device functionalities
+## Close device connection
    * Add a frame in the structure shown in 
    <img src="https://raw.githubusercontent.com/wiki/fuoar/CARODotManip/images/lv_code_insides_3.jpg" data-canonical-src="https://raw.githubusercontent.com/wiki/fuoar/CARODotManip/images/lv_code_insides_3.jpg" width="30%"/>
-
-   ## Initialisation of device connections
 
