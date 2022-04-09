@@ -1,6 +1,8 @@
 
 ![GH13 2020-03-01](https://github.com/fuoar/Controle_Manip_2020/blob/master/gfx/manip_gh13_200301.svg)
 
+[[images/setup.jpg]]
+
 ## Excitation
 
 ### Sources
@@ -37,10 +39,8 @@ With the piezos, we can access larger areas on the order of a few mm².
 
 ## Detection
 
-The emission is separated from the excitation with a long-pass filter, and several things can be performed before its detection.
+The emission is separated from the excitation with a long-pass filter, and several things can be performed before its detection either with avalanche photodiodes (APDs) or a charge-coupled device (CCD) camera.
 
-We can probe the polarisation of the emission with a set of motorised half-waveplate and a polariser aligned with the detection channel polarisation axis.
+The polarisation of the emission can be probed with a set of motorised half-waveplate and a polariser aligned with the detection channel polarisation axis.
 
-The emission can also be directed to a 50/50 beamsplitter and the two arms can be detected with two avalanche photodiodes each placed after a monochromator. 
-
-The emission can also be analysed spectrally in one of the arms with a CCD detector.
+The emission can also be directed to a 50/50 beamsplitter for intensity-interferometry experiments. In this case, the two arms can be detected with two avalanche photodiodes each placed after a monochromator. Otherwise, the emission can also be analysed spectrally in one of the arms with a CCD detector.
