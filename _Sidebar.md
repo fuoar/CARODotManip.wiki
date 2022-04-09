@@ -3,7 +3,7 @@
 ## **Understand CARODotManip**
 * **[Platform](https://github.com/fuoar/CARODotManip/wiki/Platform)**
 * **[Experiments](https://github.com/fuoar/CARODotManip/wiki/Experiments)**
-* **[Code principles](https://github.com/fuoar/CARODotManip/wiki/Code-principles)**
+* [Code principles](https://github.com/fuoar/CARODotManip/wiki/Code-principles)
 
 **Use CARODotManip**
 * [[Startup|Startup]]
