@@ -2,5 +2,5 @@
 - Open project `ControleManip.lvproj`
 - Open main VI `Controle_Manip_Main_GUI.vi`
 - [[Set sample details]]
-- Select all devices to connect
+- Select all devices to connect by toggling their control switch
 - Run the VI (white arrow in the top left toolbar or Ctrl+R)
