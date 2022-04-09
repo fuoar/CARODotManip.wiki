@@ -1,10 +1,24 @@
-# Spectrum
+## Spectrum
 
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
-# Polar
+[[images/spectrum_meas.jpg]]
+
+## XY Map
+
+[[images/map_meas.jpg]]
+
+
+## Polar
+
+[[images/polar_meas.jpg]]
+
+##  Contrast
+
+[[images/michelson_meas.jpg]]
+
+
+## APDs
+[[images/APD_meas.jpg]]
+
+
+## PLE
+[[images/PLE_meas.jpg]]
