@@ -17,7 +17,7 @@
 
 
 ## APDs
-[[images/APD_meas.jpg]]
+[[images/APDs_meas.jpg]]
 
 
 ## PLE
