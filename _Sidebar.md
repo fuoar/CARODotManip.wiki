@@ -1,17 +1,17 @@
-## [Home](https://github.com/fuoar/CARODotManip/wiki/Home)
-## [Getting started](https://github.com/fuoar/CARODotManip/wiki/Getting-started)
-## **Understand CARODotManip**
-* **[Platform](https://github.com/fuoar/CARODotManip/wiki/Platform)**
-* **[Experiments](https://github.com/fuoar/CARODotManip/wiki/Experiments)**
+[Home](https://github.com/fuoar/CARODotManip/wiki/Home)
+[Getting started](https://github.com/fuoar/CARODotManip/wiki/Getting-started)
+**Understand CARODotManip**
+* [Platform](https://github.com/fuoar/CARODotManip/wiki/Platform)
+* [Experiments](https://github.com/fuoar/CARODotManip/wiki/Experiments)
 * [Code principles](https://github.com/fuoar/CARODotManip/wiki/Code-principles)
 
-**Use CARODotManip**use 
+**Use CARODotManip**
 * [[Startup|Startup]]
 * [[NC localisation data]]
 * [[Measure]]
 * [[Save data]]
 
-## **Upgrade CARODotManip**
+**Contribute to CARODotManip**
 * [Add a device to control](https://github.com/fuoar/CARODotManip/wiki/Add-a-device-to-control)
 * [Add an experiment](https://github.com/fuoar/CARODotManip/wiki/Add-an-experiment)
 
