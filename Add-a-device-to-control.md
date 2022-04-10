@@ -3,7 +3,7 @@ To add a device, changes must be implemented in three main areas of the block di
 1. initialise device connection
 2. device functionalities
    * device control callbacks
-   * experiment
+   * [add an experiment](https://github.com/fuoar/CARODotManip/wiki/Add-an-experiment)
    * save data
 3. close device connection
 
